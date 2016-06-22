@@ -4,6 +4,7 @@ From https://github.com/opencontrol/compliance-masonry/issues/2
   - instance (UAA)
 - "The expectation is that AC-2 will be referenced in a satisfies: field in as many controls in as many of those files as necessary, but get collated together in various forms of AC-2-centered output."
   - "where there is real repetition, I think that the source layer would help distinguish why something is listed twice."
+- Noah writes his goal is "creating data structures that enable us to create continuous monitoring platforms"
 
 > PeterB: I think the source layer is currently buried...
 
