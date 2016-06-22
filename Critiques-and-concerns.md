@@ -34,7 +34,7 @@ Others which aren't yet associated with issues:
 * compliance-masonry needs to keep local components in sync with upstream repositories.  Does `get` necessarily fetch new/updated content, and overwrite local modifications?
 * most examples of compliance-masonary are pulling directly from `master`. Upstream projects should publish artifacts, or at the very least use signed Git tags and pull from those 
 * `implementation_status` seems to be part of schema and CM code, but not Control Origination (e.g. Inherited from pre-existing Provisional Authorization).
-
+  * *correction* `control_origin` is indeed part of the kwalified schema
   
 
 
