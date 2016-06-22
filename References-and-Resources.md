@@ -2,4 +2,6 @@
 - Compliance masonry: https://github.com/opencontrol/compliance-masonry
 - Opencontrol site: http://opencontrol.xyz
 - Opencontrol schema: https://github.com/opencontrol/schemas
-- A useful diagram from https://github.com/opencontrol/compliance-masonry/issues/2 ![Compliance-Masonry flow](https://cloud.githubusercontent.com/assets/47762/9829499/08d2b1dc-58bb-11e5-8185-5dc617188ae7.png)
+- Issue on controls and process vs paper: https://github.com/opencontrol/compliance-masonry/issues/2
+  - A useful diagram from above issue ![Compliance-Masonry flow](https://cloud.githubusercontent.com/assets/47762/9829499/08d2b1dc-58bb-11e5-8185-5dc617188ae7.png)
+- Issue on maximizing reuse of compliance info: https://github.com/opencontrol/compliance-masonry/issues/103 (closed w/ schemav2)
