@@ -11,3 +11,15 @@ From https://github.com/opencontrol/compliance-masonry/issues/2
 From https://github.com/opencontrol/compliance-masonry/issues/103: How can we maximize reusability of compliance information?
 - Geramirez suggests an `init` method
 - seems like most of this is incorporated into current compliance-masonry....
+
+From some comments in Slack:
+
+
+There's substantial mismatch between the opencontrol schema, https://github.com/opencontrol/schemas/blob/master/README.md or https://github.com/opencontrol/schemas#standards-documentation where standards are
+```standards:
+  C-2:
+    name: User Access
+    description: There is an affordance for managing access by...
+```
+versus the implementation in compliance masonry where the fields for standards are only `family` and `name`
+as at https://github.com/opencontrol/compliance-masonry/blob/master/models/standards.go#L14-L24 -- where there's no `description` field after all.
