@@ -12,6 +12,30 @@ From https://github.com/opencontrol/compliance-masonry/issues/103: How can we ma
 - Geramirez suggests an `init` method
 - seems like most of this is incorporated into current compliance-masonry....
 
+
+From: https://github.com/18F/compliance-toolkit/issues/25 "As a user, I should be able to easily edit my narrative text in the component.yaml"  Narratives for example from AU-2 have gone from this:
+```
+ narrative: "#### b  \nAudit logs will be made available to organizations for mutual\
+    \ support in response to security breaches, system and user access, incident reporting....\
+    \ to SIEM and log analysis systems from its  audit logging and metrics tools for\
+    \ the Cloud.Gov platform and virtual infrastructure as needed.\n  \n#### c  \n\
+    18F retains audit logs according to NARA retention standards to provide support\
+```
+to
+```
+ narrative:
+    - key: a
+      text: |
+         The 18F Program Office develops, documents, and disseminates to all 18F staff,
+         The 18F Audit and Accountability Policy which  addresses purpose, scope, roles, ...
+         that is accessible to all 18F staff.
+    - key: b
+      text: |
+         The 18F Program Office will review and update the current 18F Audit control policy
+         at least every 3 years and any documented audit procedures at least annually.
+```
+but the a, b, c sections are un-annotated and don't provide links back to the origin .yaml file.
+
 ### From some comments in Slack:
 
 **1**: https://github.com/opencontrol/schemas/issues/12: 
