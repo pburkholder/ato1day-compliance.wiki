@@ -1,0 +1,5 @@
+- Fedramp templates: https://www.fedramp.gov/resources/templates-3/
+- Compliance masonry: https://github.com/opencontrol/compliance-masonry
+- Opencontrol site: http://opencontrol.xyz
+- Opencontrol schema: https://github.com/opencontrol/schemas
+- A useful diagram from https://github.com/opencontrol/compliance-masonry/issues/2 [https://cloud.githubusercontent.com/assets/47762/9829499/08d2b1dc-58bb-11e5-8185-5dc617188ae7.png]
