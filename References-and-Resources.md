@@ -4,6 +4,9 @@ References:
 - Opencontrol site: http://opencontrol.xyz
 - Opencontrol schema: https://github.com/opencontrol/schemas
 - FedRamp Low controls from NVD/NIST: https://web.nvd.nist.gov/view/800-53/Rev4/impact?impactName=LOW
+- PDF 800-18 "Guide for Developing Security
+Plans for Federal Information
+Systems" http://csrc.nist.gov/publications/nistpubs/800-18-Rev1/sp800-18-Rev1-final.pdf
 
 
 Examples:
