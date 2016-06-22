@@ -6,6 +6,9 @@ References:
 - FedRamp Low controls from NVD/NIST: https://web.nvd.nist.gov/view/800-53/Rev4/impact?impactName=LOW
 
 
+Examples:
+- 18F identity-idp project and OpenControl: https://github.com/18F/identity-idp/tree/master/docs/security
+
 Discussions and issues:
 - Issue on controls and process vs paper: https://github.com/opencontrol/compliance-masonry/issues/2
   - A useful diagram from above issue ![Compliance-Masonry flow](https://cloud.githubusercontent.com/assets/47762/9829499/08d2b1dc-58bb-11e5-8185-5dc617188ae7.png)
