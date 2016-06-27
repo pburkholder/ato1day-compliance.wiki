@@ -2,7 +2,7 @@
 
 To operate a federal computer system in a public cloud you must obtain an Authority to Operate (ATO).  The ATO is granted by the federal agency's appointed Authorizing Official (AO), usually the CIO, based on the submission of a verifiable System Security Plan (SSP). 
 
-One way of building an SSP is to start from the SSP template here: https://www.fedramp.gov/resources/templates-3/ and fill in the blanks in them _empty_ 444 page MS word doc. That is tedious and error-prone, and the approval process would then need to consider each element of the plan as a novel approach. You'd then be waiting a long time to move forward.
+One way of building an SSP is to start from the SSP template here: https://www.fedramp.gov/resources/templates-3/ and fill in the blanks in their _empty_ 444 page MS word doc. That is tedious and error-prone, and the approval process would then need to consider each element of the plan as a novel approach. You'd then be waiting a long time to move forward.
 
 The _right way_ to obtain an ATO is to reuse well-known components _and_ to consume the Security Plan documentation that's associated with that component.  That is the intent of the schema at OpenControl (http://opencontrol.xyz) and the associated tools such as Compliance-Masonry (https://github.com/opencontrol/compliance-masonry).
 
