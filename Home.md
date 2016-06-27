@@ -8,7 +8,7 @@ The _right way_ to obtain an ATO is to reuse well-known components _and_ to cons
 
 # Rationale
 
-Obtaining an ATO the _right way_ by reusing compliance documentation of components enables us to generate and analyze compliance information at the same velocity as we now assemble and deploy systems made of known components. In other words, ATO-in-1-day for cloud-based systems.
+Obtaining an ATO the _right way_ by reusing component compliance documentation enables us to generate and analyze compliance artifacts at the same velocity as we now assemble and deploy systems from components. In other words, ATO-in-1-day for cloud-based systems.
 
 The goal of this project is to make getting started with ATO-in-1-day automation easier. This project demonstrates using OpenControl and Compliance-Masonry to automate the generation of a SSP for a very simple example project. The intent is for you to use this as a template for generating your own SSP and obtaining an ATO as soon as practical because you are re-using well-known components.
 
