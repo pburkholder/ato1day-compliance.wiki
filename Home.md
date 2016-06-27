@@ -8,7 +8,9 @@ The _right way_ to obtain an ATO is to reuse well-known components _and_ to cons
 
 # Rationale
 
-Getting started with OpenControl and Compliance-Masonry is daunting. This project demonstrates getting started with a very simple example project. The intent is for you to use this as a template for generating your own SSP and obtaining an ATO as soon as practical because you are re-using well-known components.
+The goal of Compliance as Code is to generate and analyze compliance information with the same velocity as we now build and deploy systems. In other words, to get an ATO in a 1 day.
+
+The goal of this project is to make getting started with OpenControl and Compliance-Masonry easier. This project demonstrates using OpenControl and Compliance-Masonry to automate the generation of an example SSP for a very simple example project. The intent is for you to use this as a template for generating your own SSP and obtaining an ATO as soon as practical because you are re-using well-known components.
 
 # Example SSP: [Freedonia](https://github.com/pburkholder/ato1day-compliance/tree/master/freedonia)
 
