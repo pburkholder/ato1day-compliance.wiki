@@ -7,4 +7,4 @@ Yet, it is the case we increasingly run automated tests with each commit. We are
 
 Still is documentation and assessment documentation part of the system, or types of micro services loosely joined to system and free to be maintained and improved independently? But this then begs the question of what is the API to documentation?
 
- 
+The case for assessment artifacts to change rarely comparatively to the source code is that because a System Security Plan is a _plan_ the plan is separate from the _status_ of the plan and should indeed change less frequently. 
