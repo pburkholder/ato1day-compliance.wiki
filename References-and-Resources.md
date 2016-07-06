@@ -13,6 +13,7 @@ Systems" http://csrc.nist.gov/publications/nistpubs/800-18-Rev1/sp800-18-Rev1-fi
 
 Examples:
 - 18F identity-idp project and OpenControl: https://github.com/18F/identity-idp/tree/master/docs/security
+- EPA-notice application: https://github.com/18F/epa-notice/tree/master/compliance (seemed to have moved from [eregs](https://github.com/eregs) in June/July)
 
 Discussions and issues:
 - Issue on controls and process vs paper: https://github.com/opencontrol/compliance-masonry/issues/2
