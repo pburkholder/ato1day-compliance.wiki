@@ -9,6 +9,9 @@ Plans for Federal Information
 Systems" http://csrc.nist.gov/publications/nistpubs/800-18-Rev1/sp800-18-Rev1-final.pdf
 - A guide from 18F on launching: https://pages.18f.gov/before-you-ship/
 - An early-stage compliance toolkit project with similar goals to this one: https://github.com/18F/compliance-toolkit
+- What is LATO? = Lightweight ATO:
+  * https://gsablogs.gsa.gov/innovation/2014/12/10/it-security-security-in-an-agile-development-cloud-world-by-kurt-garbars/
+  * https://pages.18f.gov/before-you-ship/ato/types/
 
 
 Examples:
