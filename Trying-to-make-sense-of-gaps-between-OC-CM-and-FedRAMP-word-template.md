@@ -38,4 +38,24 @@ and the **Control Summary Information** has blocks for:
 * Parameter AU-1(b)(1):
 * Parameter AU-1(b)(2):
 
-_OH_ Those parameters are what go in the brackets \[\] above:
+Note: The parameters are what go in the brackets \[\] above:  E.g.:
+* Parameter AU-1(a): anyone with commit access or with the word "Sparkly" in their title
+
+Note: The FedRAMP Word template has guidance that isn't at NVD/Govready, such as for AU-2 
+
+> **AU-2 Additional FedRAMP Requirements and Guidance: 
+Requirement:** Coordination between service provider and consumer shall be documented and accepted by the JAB/AO.
+
+or for AU-2(3):
+
+> **AU-2 (3) Additional FedRAMP Requirements and Guidance: 
+Guidance: Annually or whenever changes in the threat environment are communicated to the service provider by the JAB/AO.
+** 
+
+(which is pretty close to the default wording for Parameter AU-2(3)
+
+
+### NVD: https://web.nvd.nist.gov/view/800-53/Rev4/control?controlName=AU-1
+
+(same as the GovReady stuff above)
+
