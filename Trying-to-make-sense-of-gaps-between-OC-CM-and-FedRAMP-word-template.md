@@ -63,3 +63,64 @@ The FedRAMP checklist for _Control Origins_ includes as a final line: __ Inherit
 - No parameter substitution
 - No Responsible Role
 - No substitution into control_orogin/inherited
+
+
+# Narrative 
+
+## FedRAMP
+
+The FedRAMP word template has 12 sections before event getting to all the 'Minimum Security Controls':
+
+```
+1	Information System Name/Title	1
+2	Information System Categorization	1
+2.1	Information Types	2
+2.2	Security Objectives Categorization (FIPS 199)	3
+2.3	E-Authentication Determination	4
+3	Information System Owner	5
+4	Authorizing Official	5
+5	Other Designated Contacts	6
+6	Assignment of Security Responsibility	7
+7	Information System Operational Status	7
+8	Information System Type	8
+8.1	Cloud Service Models	8
+8.2	Cloud Deployment Models	9
+8.3	Leveraged Authorizations	10
+9	General System Description	10
+9.1	System Function or Purpose	10
+9.2	Information System Components and Boundaries	10
+9.3	Types of Users	11
+9.4	Network Architecture	12
+10	System Environment	13
+10.1	Hardware Inventory	13
+10.2	Software Inventory	13
+10.3	Network Inventory	13
+10.4	Data Flow	14
+10.5	Ports, Protocols and Services	14
+11	System Interconnections	16
+12	Laws, Regulations, Standards, and Guidance	17
+12.1	Applicable Laws and Regulations	17
+12.2	APPLICABLE STANDARDS AND GUIDANCE	17
+```
+
+and then has the following appendices:
+
+```
+14	Acronyms	281
+15	Attachments	284
+15.1	ATTACHMENT 1 - Information Security Policies and Procedures	285
+15.2	ATTACHMENT 2 - User Guide	287
+15.3	ATTACHMENT 3 – E-Authentication	288
+15.4	ATTACHMENT 4 – PTA / PIA	289
+15.5	ATTACHMENT 5 - Rules of Behavior	290
+15.6	ATTACHMENT 6 – Information System Contingency Plan	291
+15.7	ATTACHMENT 7 - Configuration Management Plan	292
+15.8	ATTACHMENT 8 - Incident Response Plan	293
+15.9	ATTACHMENT 9 - CIS Report and Worksheet	294
+15.10	ATTACHMENT 10 - FIPS 199	295
+15.11	ATTACHMENT 11 - Separation of Duties Matrix	296
+15.12	ATTACHMENT 12 – FedRAMP Laws and Regulations	297
+  FedRAMP Applicable Laws	297
+  FedRAMP Applicable Standards and Guidance	300
+15.13	ATTACHMENT 13 – FedRAMP Inventory Workbook	304
+```
