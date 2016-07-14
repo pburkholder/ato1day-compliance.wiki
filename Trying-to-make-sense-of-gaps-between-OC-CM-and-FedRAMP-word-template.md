@@ -124,3 +124,9 @@ and then has the following appendices:
   FedRAMP Applicable Standards and Guidance	300
 15.13	ATTACHMENT 13 – FedRAMP Inventory Workbook	304
 ```
+
+For future reference, Python's `docx` looks to be much richer than anything on the Ruby side.
+
+### Compare to component.yaml:
+
+https://github.com/opencontrol/compliance-masonry/blob/master/fixtures/component_fixtures/v3_0_0/EC2/component.yaml
